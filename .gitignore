@@ -1,0 +1,18 @@
+# Virtual environments & secrets
+.venv/
+.env
+
+# Runtime generated data
+data/chroma/
+data/loreweaver.db
+data/generated_images/
+data/eval_results/
+
+# Python & tooling caches
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.DS_Store

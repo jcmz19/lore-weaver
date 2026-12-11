@@ -1,0 +1,14 @@
+# Direct runtime and test dependencies (synced with pyproject.toml & Python 3.12 .venv)
+streamlit==1.68.0
+chromadb==1.5.9
+rank-bm25==0.2.2
+jieba==0.42.1
+python-docx==1.2.0
+openai==3.66.0
+httpx==0.29.0
+python-dotenv==1.2.4
+pydantic==2.14.4
+pillow==13.0.0
+matplotlib==3.11.2
+pandas==3.1.2
+pytest==9.2.0

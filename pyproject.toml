@@ -1,0 +1,28 @@
+[project]
+name = "lore-weaver"
+version = "0.1.0"
+description = "LoreWeaver: World-building RAG & Multimodal Creative Agent"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "streamlit>=1.40.0",
+    "chromadb>=0.5.0",
+    "rank-bm25>=0.2.2",
+    "jieba>=0.42.1",
+    "python-docx>=1.1.0",
+    "openai>=1.50.0",
+    "httpx>=0.27.0",
+    "python-dotenv>=1.0.1",
+    "pydantic>=2.9.0",
+    "pillow>=10.4.0",
+    "matplotlib>=3.9.0",
+    "pandas>=2.2.0",
+    "pytest>=8.3.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
